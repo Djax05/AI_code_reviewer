@@ -74,6 +74,31 @@ uv run python test_agent_free.py
 ```
 (Edit `OWNER`, `REPO`, and `PR_NUMBER` at the top of the file first.)
 
+## Example output
+
+A real run of `test_agent_free.py` against [PR #1 in Djax05/Sentiment-Analysis](https://github.com/Djax05/Sentiment-Analysis/pull/1). The GitHub calls below are genuine (real MCP server, real PyGithub requests); only Claude's response is scripted, since this script exists to verify the pipeline without spending API credits:
+
+```
+🔧 REAL tool call: get_pull_request
+   Input: {'repo': 'Djax05/Sentiment-Analysis', 'pr_number': 1}
+   ✅ GitHub returned: PR #1: refactor(config): centralize duplicated constants in app/config.py
+      Author: Djax05, State: closed, Branch: refactor/centralize-config -> main
+
+🔧 REAL tool call: get_pr_diff
+   Input: {'repo': 'Djax05/Sentiment-Analysis', 'pr_number': 1}
+   ✅ GitHub returned: ------ app/config.py ------
+      +10 additions -47 deletions
+
+FINAL OUTPUT
+## [MOCK REVIEW]
+This is a scripted response — no API was called.
+If you can read this, your ENTIRE pipeline works:
+MCP connection ✅  Tools ✅  GitHub ✅  Loop ✅
+Add credits and swap in the real Claude to go live!
+```
+
+For an actual Claude-written review, run `agents.py` instead — it follows the same flow but sends real requests to the Anthropic API and produces a genuine written review of the code changes.
+
 ## Project structure
 
 ```
