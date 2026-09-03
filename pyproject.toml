@@ -1,7 +1,7 @@
 [project]
 name = "ai-code-reviewer"
 version = "0.1.0"
-description = "MCP server that reviews Github repos"
+description = "MCP server and agent that reviews GitHub pull requests by fetching the diff and analyzing the changes"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
