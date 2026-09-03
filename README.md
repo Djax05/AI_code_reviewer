@@ -31,8 +31,8 @@ This request → tool call → tool result → request cycle is the **agentic lo
 ### Installation
 
 ```bash
-git clone <this-repo-url>
-cd ai-code-reviewer
+git clone https://github.com/Djax05/AI_code_reviewer.git
+cd AI_code_reviewer
 uv sync
 ```
 
@@ -82,5 +82,4 @@ agents.py            Agent client — runs the agentic review loop
 check_pr.py          Sanity check for GitHub token/repo/PR access
 test_setup.py        Sanity check for both API keys
 test_agent_free.py   End-to-end test with a mocked Claude (no API cost)
-main.py              Placeholder entry point (unused by the agent)
 ```
