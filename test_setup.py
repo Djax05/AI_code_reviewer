@@ -4,7 +4,7 @@ from anthropic import Anthropic
 from github import Github, Auth
 
 
-load_dotenv()
+load_dotenv(override=True)
 
 anthropic_key = os.getenv("ANTHROPIC_API_KEY")
 github_token = os.getenv("GITHUB_TOKEN")
