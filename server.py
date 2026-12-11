@@ -83,7 +83,7 @@ def get_file_content(repo: str, file_path: str, branch: str = "main") -> str:
     """
 
     repository = gh.get_repo(repo)
-    file_content = repository.get_content(file_path, ref=branch)
+    file_content = repository.get_contents(file_path, ref=branch)
     content = file_content.decoded_content.decode("utf-8")
 
     numbered_lines = [
